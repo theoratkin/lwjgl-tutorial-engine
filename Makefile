@@ -6,7 +6,7 @@ LIB = lib/lwjgl/*:lib/joml-1.9.12.jar:lib/PNGDecoder.jar:
 
 MAIN = engineTester/MainGameLoop
 
-SRCMODULES = $(shell find src/ -name "*.java");
+SRCMODULES = $(shell find src/ -name "*.java")
 CLASSES = $(SRCMODULES:.java=.class)
 
 %.class: %.java
